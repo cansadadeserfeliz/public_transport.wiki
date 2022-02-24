@@ -1,5 +1,7 @@
 `curl https://www.transmilenio.gov.co/Rutas/servicio_troncal/7_7santa_isabel_portal_suba`:
 
+`var detailUrl =` contains the target detail url.
+
 ```html
 <!DOCTYPE html>
 <html lang="es">
