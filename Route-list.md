@@ -1,7 +1,6 @@
 Example: https://www.transmilenio.gov.co/loader.php?lServicio=Rutas&lTipo=busqueda&lFuncion=lstRutasAjax&draw=1&columns%5B0%5D%5Bdata%5D=0&columns%5B0%5D%5Bsearchable%5D=True&columns%5B0%5D%5Borderable%5D=False&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=False&start=0&length=20&search%5Bregex%5D=False&_=1642795202244
 
 ```json
-
 {
   "draw": "1",
   "recordsTotal": "735",
@@ -69,4 +68,33 @@ Example: https://www.transmilenio.gov.co/loader.php?lServicio=Rutas&lTipo=busque
     ]
   ]
 }
+```
+
+Data Item:
+
+```html
+        <div class="containerCodigo" style="border-left: none;">
+           <div data-ss="tr"
+              class="codigoRuta "
+              style="border-bottom: 10px solid ;">12</div>
+        </div>
+        <div class="containerInfoListRuta">
+           <a title="Fontibón San Pablo - Porciúncula" target="_blank"
+              class="rutaNombre "
+              href="https://www.transmilenio.gov.co/Rutas/servicio_troncal/
+              12_fontibn_san_pablo_porcincula">
+            Fontibón San Pablo - Porciúncula
+           </a>
+           <br>
+           <p title="Lunes a S&aacute;bado 04:00 AM - 11:00 PM"
+            class="label label-horario">
+                L-S            | 04:00 AM            - 11:00 PM
+           </p>
+           &nbsp;
+           <p title="Domingo y Festivo 05:00 AM - 10:00 PM"
+            class="label label-horario">
+                D-F            | 05:00 AM            - 10:00 PM
+           </p>
+           &nbsp;
+        </div>
 ```
