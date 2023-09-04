@@ -91,151 +91,151 @@ Response:
 
 ```json
 {
-   "lista_troncales":[
-      {
-         "id":"1",
-         "nombre":"Caracas",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#00398B",
-         "letra":"A",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal1.pdf"
-      },
-      {
-         "id":"2",
-         "nombre":"Autonorte",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#95B734",
-         "letra":"B",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal2.pdf"
-      },
-      {
-         "id":"3",
-         "nombre":"Suba",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#EABF3B",
-         "letra":"C",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal3.pdf"
-      },
-      {
-         "id":"4",
-         "nombre":"Calle 80",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#7B6CA7",
-         "letra":"D",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal4.pdf"
-      },
-      {
-         "id":"5",
-         "nombre":"NQS Central",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#9C6C0C",
-         "letra":"E",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal5.pdf"
-      },
-      {
-         "id":"6",
-         "nombre":"Am&eacute;ricas",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#BB0615",
-         "letra":"F",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal6.pdf"
-      },
-      {
-         "id":"7",
-         "nombre":"NQS Sur",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#3D9CD7",
-         "letra":"G",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal7.pdf"
-      },
-      {
-         "id":"8",
-         "nombre":"Caracas Sur",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#D88C00",
-         "letra":"H",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal8.pdf"
-      },
-      {
-         "id":"9",
-         "nombre":"Eje Ambiental",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#D0A2AA",
-         "letra":"J",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal9.pdf"
-      },
-      {
-         "id":"10",
-         "nombre":"Calle 26",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#CAB07C",
-         "letra":"K",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal10.pdf"
-      },
-      {
-         "id":"11",
-         "nombre":"Carrera 10",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#00949C",
-         "letra":"L",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal11.pdf"
-      },
-      {
-         "id":"12",
-         "nombre":"Carrera 7",
-         "estado":"null",
-         "comunidad":"0",
-         "cliente":"null",
-         "extension_icono":"null",
-         "color":"#8A0079",
-         "letra":"M",
-         "ruta_esquema_pdf":"https:\/\/www.transmilenio.gov.co\/info\/transmilenio\/media\/RutasEsquemaTroncal12.pdf"
-      },
-      {
-         "id":"13",
-         "nombre":"TransMICable",
-         "estado":"",
-         "comunidad":"0",
-         "cliente":"",
-         "extension_icono":"",
-         "color":"#808000",
-         "letra":"T",
-         "ruta_esquema_pdf":false
-      }
-   ],
-   "STATUS":true
+    "lista_troncales": [
+        {
+            "id": "1",
+            "nombre": "Caracas",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#00398B",
+            "letra": "A",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal1.pdf"
+        },
+        {
+            "id": "2",
+            "nombre": "Autonorte",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#95B734",
+            "letra": "B",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal2.pdf"
+        },
+        {
+            "id": "3",
+            "nombre": "Suba",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#EABF3B",
+            "letra": "C",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal3.pdf"
+        },
+        {
+            "id": "4",
+            "nombre": "Calle 80",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#7B6CA7",
+            "letra": "D",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal4.pdf"
+        },
+        {
+            "id": "5",
+            "nombre": "NQS Central",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#9C6C0C",
+            "letra": "E",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal5.pdf"
+        },
+        {
+            "id": "6",
+            "nombre": "Am&eacute;ricas",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#BB0615",
+            "letra": "F",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal6.pdf"
+        },
+        {
+            "id": "7",
+            "nombre": "NQS Sur",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#3D9CD7",
+            "letra": "G",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal7.pdf"
+        },
+        {
+            "id": "8",
+            "nombre": "Caracas Sur",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#D88C00",
+            "letra": "H",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal8.pdf"
+        },
+        {
+            "id": "9",
+            "nombre": "Eje Ambiental",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#D0A2AA",
+            "letra": "J",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal9.pdf"
+        },
+        {
+            "id": "10",
+            "nombre": "Calle 26",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#CAB07C",
+            "letra": "K",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal10.pdf"
+        },
+        {
+            "id": "11",
+            "nombre": "Carrera 10",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#00949C",
+            "letra": "L",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal11.pdf"
+        },
+        {
+            "id": "12",
+            "nombre": "Carrera 7",
+            "estado": "null",
+            "comunidad": "0",
+            "cliente": "null",
+            "extension_icono": "null",
+            "color": "#8A0079",
+            "letra": "M",
+            "ruta_esquema_pdf": "https://www.transmilenio.gov.co/info/transmilenio/media/RutasEsquemaTroncal12.pdf"
+        },
+        {
+            "id": "13",
+            "nombre": "TransMICable",
+            "estado": "",
+            "comunidad": "0",
+            "cliente": "",
+            "extension_icono": "",
+            "color": "#808000",
+            "letra": "T",
+            "ruta_esquema_pdf": false
+        }
+    ],
+    "STATUS": true
 }
 ```
