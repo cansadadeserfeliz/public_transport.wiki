@@ -4,7 +4,7 @@
   * API Explorer Rutas Zonales SITP: https://datosabiertos-transmilenio.hub.arcgis.com/datasets/rutas-zonales-sitp/api
   * API Explorer Estaciones Troncales de TRANSMILENIO: https://datosabiertos-transmilenio.hub.arcgis.com/datasets/estaciones-troncales-de-transmilenio/api
 
-* Paraderos SITP (table): https://transport.opendatasoft.com/explore/dataset/paraderos-sitp/table/
+* [Movilidata Bogotá ] Paraderos SITP (table): https://transport.opendatasoft.com/explore/dataset/paraderos-sitp/table/
 
 * Moovit:
   * Transporte público en Bogotá: https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-Bogota-762
