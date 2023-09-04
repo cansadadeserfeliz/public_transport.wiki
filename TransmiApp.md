@@ -1,7 +1,8 @@
 # Ubicación de los buses de la ruta
 
+URL: `https://tmsa-transmiapp-shvpc.uc.r.appspot.com//location/ruta?ruta=K309`
+
 ```
-URL	https://tmsa-transmiapp-shvpc.uc.r.appspot.com//location/ruta?ruta=K309
 :method: POST
 :scheme: https
 :headers
