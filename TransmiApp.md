@@ -77,7 +77,7 @@ Response:
 ]
 ```
 
-# Lista de troncales
+# Lista de troncales de Transmilenio
 
 URL: `https://www.transmilenio.gov.co/loader.php?lServicio=Rutas&lTipo=api&lFuncion=allTroncales`
 
